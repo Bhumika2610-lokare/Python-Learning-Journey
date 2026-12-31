@@ -55,7 +55,7 @@ Python-Learning-Journey/
 ├── README.md
 │
 └── Day-01/
-    └── Day-01_Python_Basics.py
+    └── Day-01_Python_Basics.ipynb
 ```
 
 ## 🎯 Learning Goals
