@@ -58,6 +58,19 @@ The else block executes after a loop finishes normally without encountering a br
 
 An infinite loop continues executing because its termination condition never becomes False. It can be controlled using a proper condition or a break statement.
 
+**11. enumerate() Function**
+
+The enumerate() function allows us to iterate over a sequence while accessing both the index and value of each element. It is useful when we need the position and corresponding element during iteration.
+
+**12. Looping with Conditions**
+
+Conditional statements such as if, elif and else can be used inside loops to perform different actions based on specific conditions. They help filter values and control program execution during each iteration.
+
+**13. Common Loop Errors**
+
+Common loop errors include off-by-one errors, infinite loops and indentation errors. Understanding these mistakes helps write correct loops and avoid unexpected program behaviour.
+
+
 ### Concepts Learned
 
 - Difference between `for` and `while` loops.
